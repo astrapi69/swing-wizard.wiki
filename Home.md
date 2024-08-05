@@ -37,8 +37,8 @@ Import the required packages:
 import io.github.astrapi69.swing.wizard.*;
 import javax.swing.*;
 ```
-Creating a Wizard
-Step 1: Define Wizard States
+## Creating a Wizard
+### Step 1: Define Wizard States
 Create an enumeration that defines the different states of your wizard. Each state corresponds to a step in the wizard.
 
 ```java
@@ -66,7 +66,7 @@ public enum CustomState implements BaseWizardState<BaseWizardStateMachine> {
     }
 }
 ```
-Step 2: Create Panels for Each Step
+### Step 2: Create Panels for Each Step
 Create a JPanel for each step in the wizard.
 
 ```java
@@ -98,7 +98,7 @@ public class ThirdStepPanel extends JPanel {
     }
 }
 ```
-Step 3: Create the Wizard Content Panel
+### Step 3: Create the Wizard Content Panel
 The WizardContentPanel manages the different step panels using a CardLayout.
 
 ```java
@@ -121,7 +121,7 @@ public class WizardContentPanel extends BaseCardLayoutPanel<Object> {
     }
 }
 ```
-Step 4: Implement the Wizard State Machine
+### Step 4: Implement the Wizard State Machine
 Create a class that manages the state transitions of the wizard using the state pattern.
 
 ```java
@@ -151,7 +151,7 @@ public class WizardStateMachine implements IWizardStateMachine<BaseWizardState<W
     }
 }
 ```
-Step 5: Create the Wizard Panel
+### Step 5: Create the Wizard Panel
 Create the main wizard panel that integrates the content panel and navigation controls.
 
 ```java
@@ -266,24 +266,24 @@ public class WizardPanel extends BasePanel<BaseWizardStateMachine> {
 }
 ```
 
-Understanding the State Pattern
+## Understanding the State Pattern
 The state pattern is a behavioral design pattern that allows an object to change its behavior when its internal state changes. In this context, the wizard's steps and their transitions are managed using the state pattern.
 
 State Interface (BaseWizardState): This interface defines the behavior for each state.
 Concrete States (CustomState): Each enum value represents a concrete state, implementing the behavior defined in the state interface.
 Context (WizardStateMachine): This class maintains an instance of a concrete state and delegates state-specific behavior to the current state object.
-Example Project
+### Example Project
 For a complete example project, refer to the example directory in the repository.
 
-FAQ
+### FAQ
 Q: How do I add a new step to the wizard?
 A: Define a new state in the CustomState enum, create a new panel for the step, and add the panel to the WizardContentPanel.
 
 Q: How do I customize the navigation buttons?
 A: Override the newNavigationPanel method in the WizardPanel class to customize the navigation panel.
 
-Contributing
+### Contributing
 Contributions are welcome! Please read the [contributing guidelines](https://github.com/astrapi69/swing-wizard/wiki/CONTRIBUTING.md) for more information.
 
-License
+### License
 This project is licensed under the MIT License. See the [LICENSE](https://github.com/astrapi69/swing-wizard/wiki/LICENSE) file for details.
