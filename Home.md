@@ -283,7 +283,7 @@ Q: How do I customize the navigation buttons?
 A: Override the newNavigationPanel method in the WizardPanel class to customize the navigation panel.
 
 ### Contributing
-Contributions are welcome! Please read the [contributing guidelines](https://github.com/astrapi69/swing-wizard/wiki/CONTRIBUTING.md) for more information.
+Contributions are welcome! Please read the [contributing guidelines](https://github.com/astrapi69/swing-wizard/blob/master/.github/CONTRIBUTING.md) for more information.
 
 ### License
-This project is licensed under the MIT License. See the [LICENSE](https://github.com/astrapi69/swing-wizard/wiki/LICENSE) file for details.
+This project is licensed under the MIT License. See the [LICENSE](https://github.com/astrapi69/swing-wizard/blob/master/LICENSE) file for details.
